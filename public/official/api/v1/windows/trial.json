@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "product_id": "lvlvshun-windows",
+  "platform": "windows-x64",
+  "channel": "trial",
+  "latest_version": "0.7.0",
+  "minimum_supported_version": "0.5.0",
+  "published_at": "2026-09-08T17:15:20+08:00",
+  "mandatory": false,
+  "release_page_url": "https://lls.shuoyue.cloud/official/",
+  "message": "0.7.0 更新包已发布，前往官网通过百度网盘下载。",
+  "release_notes": [
+    "三维门型展示加入更多款式、多轨推拉和单侧折叠组合",
+    "优化型材、木纹和玻璃质感，完善锁具、格条与门框细节",
+    "支持拖动门扇开合，样板间随门体尺寸适配，镜头可围绕门体观察",
+    "新增独立 3D 试用额度：款式、门型或扇数组合累计操作 100 次"
+  ],
+  "installer": {
+    "available": false,
+    "url": null,
+    "size_bytes": null,
+    "sha256": null,
+    "authenticode_subject": null
+  },
+  "mirrors": []
+}

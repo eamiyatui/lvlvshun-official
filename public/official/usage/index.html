@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>匿名使用统计 · 铝铝顺</title>
+  <link rel="icon" href="/official/assets/logo_mark.png">
+  <link rel="stylesheet" href="/official/styles.css?v=20260809-usage-page">
+  <link rel="stylesheet" href="/official/usage/usage.css?v=20260908-web3d">
+</head>
+<body class="usage-page-body">
+  <header class="usage-page-header">
+    <a class="brand" href="/official/" aria-label="返回铝铝顺正式版官网">
+      <img src="/official/assets/logo_mark.png" alt="铝铝顺标志">
+      <span>铝铝顺</span>
+    </a>
+    <a class="usage-back-link" href="/official/">返回官网</a>
+  </header>
+
+  <main class="usage-page-main">
+    <section class="usage-page-card" aria-labelledby="usage-page-title">
+      <div class="usage-auth" id="usage-auth-view">
+        <p class="usage-dialog-label">内部查看</p>
+        <h1 id="usage-page-title">匿名使用统计</h1>
+        <p>输入访问密码后查看客户端使用频率，以及 3D 网页的匿名浏览器访客和访问次数。这里不包含用户名、IP、客户、订单或金额。</p>
+        <form id="usage-auth-form">
+          <label for="usage-password">访问密码</label>
+          <div class="usage-password-row">
+            <input id="usage-password" name="password" type="password" inputmode="numeric" autocomplete="off" maxlength="64" required autofocus>
+            <button type="submit" id="usage-submit">查看统计</button>
+          </div>
+          <p class="usage-auth-status" id="usage-auth-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="usage-results" id="usage-results" hidden>
+        <div class="usage-results-heading">
+          <div>
+            <p class="usage-dialog-label">匿名使用统计</p>
+            <h1>软件与网页使用统计</h1>
+          </div>
+          <button type="button" id="usage-refresh">刷新</button>
+        </div>
+        <p class="usage-generated" id="usage-generated"></p>
+        <section class="usage-web3d-section" aria-labelledby="usage-web3d-title">
+          <h2 id="usage-web3d-title">3D 网页访问</h2>
+          <p class="usage-section-note" id="usage-web3d-rule"></p>
+          <p class="usage-web3d-status" id="usage-web3d-status" role="status"></p>
+          <div class="usage-metrics usage-web3d-metrics" id="usage-web3d-metrics"></div>
+          <p class="usage-section-note" id="usage-web3d-last"></p>
+          <details class="usage-web3d-daily">
+            <summary>查看每日访问次数</summary>
+            <div class="usage-table-wrap">
+              <table class="usage-web3d-table">
+                <thead><tr><th scope="col">日期</th><th scope="col">访问次数</th><th scope="col">匿名访客</th></tr></thead>
+                <tbody id="usage-web3d-daily-body"></tbody>
+              </table>
+            </div>
+          </details>
+          <details class="usage-web3d-daily" open>
+            <summary>查看近期匿名浏览器访客</summary>
+            <p class="usage-section-note" id="usage-web3d-visitor-summary"></p>
+            <div class="usage-table-wrap">
+              <table class="usage-web3d-visitors-table">
+                <thead><tr><th scope="col">访客编号</th><th scope="col">设备类别</th><th scope="col">系统 / 浏览器</th><th scope="col">保留期内首次访问</th><th scope="col">最近访问</th><th scope="col">近 90 天次数</th></tr></thead>
+                <tbody id="usage-web3d-visitors-body"></tbody>
+              </table>
+            </div>
+          </details>
+        </section>
+        <h2 class="usage-client-title">客户端使用频率</h2>
+        <div class="usage-metrics" id="usage-metrics"></div>
+        <div class="usage-tables">
+          <section class="usage-device-section">
+            <h2>设备明细</h2>
+            <p class="usage-section-note">设备代码用于区分名称相同的电脑；旧版客户端尚未上报的信息会显示为“未提供”。</p>
+            <div class="usage-table-wrap">
+              <table class="usage-device-table">
+                <thead><tr><th>电脑</th><th>Windows</th><th>架构</th><th>客户端</th><th>首次使用</th><th>最近使用</th><th>启动次数</th></tr></thead>
+                <tbody id="usage-device-body"></tbody>
+              </table>
+            </div>
+          </section>
+          <section>
+            <h2>最近 30 天</h2>
+            <div class="usage-table-wrap">
+              <table>
+                <thead><tr><th>日期</th><th>使用安装</th><th>启动次数</th></tr></thead>
+                <tbody id="usage-daily-body"></tbody>
+              </table>
+            </div>
+          </section>
+          <section>
+            <h2>版本分布</h2>
+            <div class="usage-table-wrap">
+              <table>
+                <thead><tr><th>版本</th><th>使用安装</th><th>启动次数</th></tr></thead>
+                <tbody id="usage-version-body"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/official/usage/usage.js?v=20260908-web3d"></script>
+</body>
+</html>
