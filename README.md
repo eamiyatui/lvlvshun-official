@@ -30,3 +30,7 @@ python .\usage-api\server.py --host 127.0.0.1 --port 8310 --data-dir .\data
 - `/official/api/v1/web3d-usage/visit`
 
 生产环境中的统计数据库、随机盐值和管理员密码单独管理。[统计接口说明](usage-api/README.md)
+
+## 许可证
+
+本项目的原创代码使用 [MIT 许可证](LICENSE)。品牌标识、宣传图片、视频和站外下载的安装包各自保留原有授权。
